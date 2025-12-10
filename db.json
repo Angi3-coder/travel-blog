@@ -1,0 +1,12 @@
+{
+    "destinations":[
+        {
+            "id":1,
+            "location": "Mt. Kenya",
+            "duration": "2 weeks",
+            "description": "Hiking to Lenana Peak",
+            "image": "https://images.pexels.com/photos/417173/pexels-photo-417173.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500"
+        }
+        
+    ]
+}

@@ -1,25 +1,25 @@
 import logo from './logo.svg';
 import './App.css';
+import Home from './pages/Home';
+import ReactNavbar from './components/Navbar';
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import Destinations from './pages/Destinations';
+import Gallery from './pages/Gallery';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <BrowserRouter>
+      <ReactNavbar />
+      <Routes>
+        <Route path='/' element={<Home />} />
+        <Route path='/destinations' element={<Destinations />} />
+        <Route path='/gallery' element={<Gallery />} />
+      </Routes>
+    </BrowserRouter>
   );
 }
 
 export default App;
+
+// router - navigater
+// npm install react-router-dom
