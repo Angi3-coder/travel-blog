@@ -1,12 +1,25 @@
 {
-    "destinations":[
-        {
-            "id":1,
-            "location": "Mt. Kenya",
-            "duration": "2 weeks",
-            "description": "Hiking to Lenana Peak",
-            "image": "https://images.pexels.com/photos/417173/pexels-photo-417173.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500"
-        }
-        
-    ]
+  "destinations": [
+    {
+      "id": "1",
+      "location": "Mt. Kenya",
+      "duration": "2 weeks",
+      "description": "Hiking to Lenana Peak",
+      "image": "https://images.pexels.com/photos/417173/pexels-photo-417173.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500"
+    },
+    {
+      "id": "7d0c",
+      "location": "Masaai Mara",
+      "duration": "1 week",
+      "description": "Went on a safari",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4VeQHGesQfK1rx-hM1x-EJ42qFHNQojMaRA&s"
+    },
+    {
+      "id": "4107",
+      "location": "Diani Beach",
+      "duration": "3 Days",
+      "description": "Swimming in Indian Ocean",
+      "image": "https://www.tsavonationalparkkenya.com/wp-content/uploads/2023/04/istockphoto-1226321192-612x612-1.jpg"
+    }
+  ]
 }
